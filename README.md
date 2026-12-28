@@ -6,6 +6,8 @@
 
 
 <img width="767" height="745" alt="изображение" src="https://github.com/user-attachments/assets/fcc4b746-1417-43de-b75d-df958015714d" />
+<img width="1280" height="695" alt="изображение" src="https://github.com/user-attachments/assets/d0061cc8-e4a3-4a50-856c-b0d426fb7afe" />
+
 
 
 Сборка в Андройде при входе в папку через консоль Termux
